@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LMR36510ADDAR") (type "KiCad") (uri "${KIPRJMOD}/Buck Boost V2 Custom Libraries/LMR36510ADDAR/LMR36510ADDAR.pretty") (options "") (descr ""))
+	(lib (name "LT8390") (type "KiCad") (uri "${KIPRJMOD}/Buck Boost V2 Custom Libraries/LT8390.pretty") (options "") (descr ""))
+	(lib (name "HackClub") (type "KiCad") (uri "${KIPRJMOD}/Buck Boost V2 Custom Libraries/HackClub.pretty") (options "") (descr ""))
+)

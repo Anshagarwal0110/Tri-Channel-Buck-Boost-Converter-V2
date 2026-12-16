@@ -1,0 +1,3 @@
+KiCad libraries, by the KiCad Libraries Team: https://gitlab.com/kicad/libraries
+Licence: CC-BY-SA-4.0 with the KiCad libraries' design exception: https://creativecommons.org/licenses/by-sa/4.0/ and https://www.kicad.org/libraries/license/
+Files: LMR36510ADDAR.pretty/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm.kicad_mod, LMR36510ADDAR.step
